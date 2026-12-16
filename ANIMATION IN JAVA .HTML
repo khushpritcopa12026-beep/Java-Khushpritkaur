@@ -1,0 +1,23 @@
+ Program 1: Move an Object Using JavaScript This program moves a box from left to right. 
+<html> 
+<body> 
+ <div id="box" style="width:100px;height:100px;
+ background-color:red;
+ position:absolute; 
+left:0px;"> 
+</div>
+  <script>
+ var pos = 0;
+
+  function move()
+ {    
+ if (pos < 300)
+     {  
+       pos = pos + 5; 
+         document.getElementById("box").style.left = pos + "px";
+     }
+ } 
+ setInterval(move, 50);
+ </script> 
+ </body>
+ </html> 
